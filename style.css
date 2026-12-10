@@ -1,0 +1,251 @@
+/* General Styling */
+
+body {
+    background-color: lightgray;
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222222;
+    margin: 0;
+}
+
+/* Header */
+
+header {
+    background-color: #333333;
+    padding: 20px;
+}
+
+header img {
+    width: 100px;
+    height: auto;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    background-color: #555555;
+    padding: 10px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    background-color: darkred;
+}
+
+nav a.active {
+    background-color: darkred;
+}
+
+nav a:active {
+    background-color: #b30000;
+}
+
+nav a:focus {
+    outline: 2px solid white;
+}
+
+/* Main Content */
+
+main {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 1000px;
+    border: 1px solid gray;
+}
+
+/* Typography */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Oswald', Arial, sans-serif;
+}
+
+h1 {
+    color: darkred;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+h4,
+h5,
+h6 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+p {
+    max-width: 65ch;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.highlight {
+    color: darkred;
+    font-weight: bold;
+}
+
+main img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Home Page Flexbox */
+
+.home-layout {
+    display: flex;
+    gap: 20px;
+}
+
+.home-layout div {
+    flex: 1;
+    min-width: 0;
+}
+
+.car-image {
+    width: 100%;
+}
+
+/* Features Page Grid */
+
+.features-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.feature-box {
+    background-color: #eeeeee;
+    border: 1px solid gray;
+    padding: 15px;
+}
+
+/* Links and Button */
+
+main a {
+    color: darkred;
+}
+
+main a:hover {
+    color: #b30000;
+}
+
+.button {
+    display: inline-block;
+    background-color: darkred;
+    padding: 10px;
+    text-decoration: none;
+}
+
+main a.button {
+    color: white;
+}
+
+main a.button:hover {
+    background-color: #b30000;
+}
+
+/* Order Form */
+
+.form-container {
+    background-color: #eeeeee;
+    border: 1px solid gray;
+    padding: 20px;
+    max-width: 600px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+select,
+textarea {
+    padding: 8px;
+    max-width: 100%;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid darkred;
+}
+
+input[type="submit"] {
+    background-color: darkred;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #b30000;
+}
+
+/* Footer */
+
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer a {
+    color: white;
+}
+
+footer a:hover {
+    color: lightgray;
+}
+
+footer a:focus {
+    outline: 2px solid white;
+}
+
+/* Smaller Screens */
+
+@media (max-width: 700px) {
+    .home-layout {
+        flex-direction: column;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}

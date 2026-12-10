@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Order BMW M4 CSL</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&amp;family=Roboto:wght@400;700&amp;display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="index.html">
+            <img src="images/logo.jpg" alt="BMW Logo" class="logo">
+        </a>
+
+        <!-- Navigation -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="order.html" class="active">Order</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <h1>Order the BMW M4 CSL</h1>
+        <p>
+            Interested in the BMW M4 CSL? Fill out the
+            form below to show your interest in ordering one.
+        </p>
+
+        <section class="form-container">
+            <h2>Order Form</h2>
+
+            <!-- Order Form -->
+            <form action="#" method="get">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="colour">Choose a colour:</label>
+                <select id="colour" name="colour">
+                    <option>Black</option>
+                    <option>White</option>
+                    <option>Red</option>
+                    <option>Grey</option>
+                </select>
+
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" name="quantity" min="1" value="1">
+
+                <label for="message">Additional Comments:</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+
+                <input type="submit" value="Submit Order">
+
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>BMW M4 CSL - 2026</p>
+        <p>
+            Logo Source:
+            <a href="https://commons.wikimedia.org/wiki/File:BMW.svg">Website</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
